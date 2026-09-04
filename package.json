@@ -1,0 +1,14 @@
+{
+  "name": "upsell-cross-sell-agent",
+  "version": "1.0.0",
+  "description": "Razorpay AI Buildathon - Track 1 (AI Growth & Agentic Commerce): bounded, gated upsell & cross-sell agent on Razorpay test-mode APIs",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "razorpay": "^2.9.4",
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "cartId": "cart_001",
+    "customerName": "Aditi",
+    "items": [{ "skuId": "sku_phone_128", "qty": 1 }]
+  },
+  {
+    "cartId": "cart_002",
+    "customerName": "Rohan",
+    "items": [{ "skuId": "sku_laptop_i5", "qty": 1 }]
+  },
+  {
+    "cartId": "cart_003",
+    "customerName": "Meera",
+    "items": [{ "skuId": "sku_case_001", "qty": 2 }]
+  },
+  {
+    "cartId": "cart_004",
+    "customerName": "Zoya",
+    "items": [
+      { "skuId": "sku_phone_128", "qty": 1 },
+      { "skuId": "sku_earbuds_01", "qty": 1 }
+    ]
+  },
+  {
+    "cartId": "cart_005",
+    "customerName": "Kabir",
+    "items": [{ "skuId": "sku_unknown_999", "qty": 1 }]
+  },
+ {
+    "cartId": "cart_006",
+    "customerName": "Nikhat Electronics (bulk order)",
+    "items": [
+      { "skuId": "sku_laptop_i5", "qty": 5 },
+      { "skuId": "sku_sleeve_001", "qty": 1 },
+      { "skuId": "sku_mouse_001", "qty": 1 }
+    ]
+  },
+    {
+    "cartId": "cart_007",
+    "customerName": "Priya (₹0 cart — real Razorpay failure demo)",
+    "items": [{ "skuId": "sku_free_sample", "qty": 1 }]
+  }
+]

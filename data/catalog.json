@@ -1,0 +1,60 @@
+[
+  {
+    "id": "sku_phone_128",
+    "name": "Aster Phone 128GB",
+    "price": 1499900,
+    "category": "phone",
+    "upgradeTo": "sku_phone_256",
+    "pairsWith": ["sku_case_001", "sku_earbuds_01"]
+  },
+  {
+    "id": "sku_phone_256",
+    "name": "Aster Phone 256GB",
+    "price": 1799900,
+    "category": "phone"
+  },
+  {
+    "id": "sku_case_001",
+    "name": "Aster Silicone Case",
+    "price": 99900,
+    "category": "accessory"
+  },
+  {
+    "id": "sku_earbuds_01",
+    "name": "Aster Buds Pro",
+    "price": 349900,
+    "category": "accessory"
+  },
+  {
+    "id": "sku_laptop_i5",
+    "name": "Aster Book i5",
+    "price": 5499900,
+    "category": "laptop",
+    "upgradeTo": "sku_laptop_i7",
+    "pairsWith": ["sku_sleeve_001", "sku_mouse_001"]
+  },
+  {
+    "id": "sku_laptop_i7",
+    "name": "Aster Book i7",
+    "price": 6999900,
+    "category": "laptop"
+  },
+  {
+    "id": "sku_sleeve_001",
+    "name": "Aster Laptop Sleeve",
+    "price": 149900,
+    "category": "accessory"
+  },
+  {
+    "id": "sku_mouse_001",
+    "name": "Aster Wireless Mouse",
+    "price": 129900,
+    "category": "accessory"
+  },
+  {
+    "id": "sku_free_sample",
+    "name": "Free Sample Voucher",
+    "price": 0,
+    "category": "accessory"
+  }
+]
